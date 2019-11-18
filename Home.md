@@ -3,7 +3,7 @@
 ## Project description
 This Wiki is the second part of the final project for the DTU course Social graphs and interactions (02805). 
 
-The website contains our analysis, it tells the story about the data that we're interested in. The website is be technical, but rather aiming at using visualization and explanation to get our insights across to a non-scientific reader.
+The website contains our analysis, it tells the story about the data that we're interested in. The website is not technical, but rather aiming at using visualization and explanation to get our insights across to a non-scientific reader.
 
 ## Wiki
 This Wiki is includes..
