@@ -16,4 +16,4 @@ The data used for this project can also be downloaded from the [repository](http
 Some more about the data..
 
 ## Explainer notebook
-Further more an explanatory notebook can be downloaded from the repository or seen here (put link here)
+Further more an explanatory notebook can be downloaded from the [repository](https://github.com/LunaHub/TopMostTwitter_Social_Graphs_2019/tree/master/explanatory_notebook) or seen here (put link here)
