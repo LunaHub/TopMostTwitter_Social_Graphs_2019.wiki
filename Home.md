@@ -11,9 +11,9 @@ This Wiki is includes..
 A 3 minute movie, which explains the central idea/concept can be found here (put link here).
 
 ## Data
-The data used for this project can also be downloaded from the [repository](https://github.com/LunaHub/TopMostTwitter_Social_Graphs_2019/tree/master/data) or from [Hardvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?id=3047332).
+The data used for this project can be downloaded from the [repository](https://github.com/LunaHub/TopMostTwitter_Social_Graphs_2019/tree/master/data) or from [Hardvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?id=3047332).
 
 Some more about the data..
 
 ## Explainer notebook
-Further more an explanatory notebook can be downloaded from the [repository](https://github.com/LunaHub/TopMostTwitter_Social_Graphs_2019/tree/master/explanatory_notebook) or seen here (put link here)
+Further more an explanatory notebook can also be downloaded from the [repository](https://github.com/LunaHub/TopMostTwitter_Social_Graphs_2019/tree/master/explanatory_notebook) or seen here (put link here)
